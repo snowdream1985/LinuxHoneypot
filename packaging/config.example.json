@@ -19,6 +19,132 @@
       "description": "FTP 连接诱捕"
     },
     {
+      "id": "telnet",
+      "name": "Telnet",
+      "port": 23,
+      "enabled": true,
+      "description": "Telnet 连接诱捕"
+    },
+    {
+      "id": "smtp",
+      "name": "SMTP",
+      "port": 25,
+      "enabled": true,
+      "description": "SMTP 邮件投递连接诱捕"
+    },
+    {
+      "id": "dns-tcp",
+      "name": "DNS (TCP)",
+      "port": 53,
+      "enabled": true,
+      "description": "DNS TCP 连接诱捕"
+    },
+    {
+      "id": "pop3",
+      "name": "POP3",
+      "port": 110,
+      "enabled": true,
+      "description": "POP3 邮件接收连接诱捕"
+    },
+    {
+      "id": "msrpc",
+      "name": "MS RPC",
+      "port": 135,
+      "enabled": true,
+      "description": "Windows RPC 端点映射连接诱捕"
+    },
+    {
+      "id": "netbios",
+      "name": "NetBIOS",
+      "port": 139,
+      "enabled": true,
+      "description": "NetBIOS 会话服务连接诱捕"
+    },
+    {
+      "id": "imap",
+      "name": "IMAP",
+      "port": 143,
+      "enabled": true,
+      "description": "IMAP 邮件访问连接诱捕"
+    },
+    {
+      "id": "ldap",
+      "name": "LDAP",
+      "port": 389,
+      "enabled": true,
+      "description": "LDAP 目录服务连接诱捕"
+    },
+    {
+      "id": "smb",
+      "name": "SMB",
+      "port": 445,
+      "enabled": true,
+      "description": "SMB 文件共享连接诱捕"
+    },
+    {
+      "id": "smtps",
+      "name": "SMTPS",
+      "port": 465,
+      "enabled": true,
+      "description": "SMTPS 加密邮件投递连接诱捕"
+    },
+    {
+      "id": "ldaps",
+      "name": "LDAPS",
+      "port": 636,
+      "enabled": true,
+      "description": "LDAPS 加密目录服务连接诱捕"
+    },
+    {
+      "id": "imaps",
+      "name": "IMAPS",
+      "port": 993,
+      "enabled": true,
+      "description": "IMAPS 加密邮件访问连接诱捕"
+    },
+    {
+      "id": "pop3s",
+      "name": "POP3S",
+      "port": 995,
+      "enabled": true,
+      "description": "POP3S 加密邮件接收连接诱捕"
+    },
+    {
+      "id": "mssql",
+      "name": "MSSQL",
+      "port": 1433,
+      "enabled": true,
+      "description": "Microsoft SQL Server 连接诱捕"
+    },
+    {
+      "id": "oracle",
+      "name": "Oracle",
+      "port": 1521,
+      "enabled": true,
+      "description": "Oracle 数据库监听连接诱捕"
+    },
+    {
+      "id": "nfs",
+      "name": "NFS",
+      "port": 2049,
+      "enabled": true,
+      "description": "NFS 文件系统连接诱捕"
+    },
+    {
+      "id": "zookeeper",
+      "name": "ZooKeeper",
+      "port": 2181,
+      "enabled": true,
+      "description": "ZooKeeper 协调服务连接诱捕"
+    },
+    {
+      "id": "docker",
+      "name": "Docker API",
+      "port": 2375,
+      "enabled": true,
+      "description": "Docker 未加密管理 API 连接诱捕"
+    },
+    {
       "id": "mysql",
       "name": "MySQL",
       "port": 3306,
@@ -30,35 +156,77 @@
       "name": "RDP",
       "port": 3389,
       "enabled": true,
-      "description": "RDP 连接诱捕（不模拟远程桌面协议）"
+      "description": "Remote Desktop 连接诱捕"
     },
     {
-      "id": "http-8080",
-      "name": "HTTP",
-      "port": 8080,
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "port": 5432,
       "enabled": true,
-      "description": "HTTP 备用端口连接诱捕"
+      "description": "PostgreSQL 数据库连接诱捕"
     },
     {
-      "id": "ssh",
-      "name": "SSH",
-      "port": 22,
-      "enabled": false,
-      "description": "SSH 连接诱捕，启用前请确认真实管理服务不会冲突"
+      "id": "amqp",
+      "name": "AMQP",
+      "port": 5672,
+      "enabled": true,
+      "description": "AMQP 消息队列连接诱捕"
     },
     {
-      "id": "telnet",
-      "name": "Telnet",
-      "port": 23,
-      "enabled": false,
-      "description": "Telnet 连接诱捕"
+      "id": "vnc",
+      "name": "VNC",
+      "port": 5900,
+      "enabled": true,
+      "description": "VNC 远程桌面连接诱捕"
     },
     {
       "id": "redis",
       "name": "Redis",
       "port": 6379,
-      "enabled": false,
-      "description": "Redis 连接诱捕"
+      "enabled": true,
+      "description": "Redis 缓存服务连接诱捕"
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes API",
+      "port": 6443,
+      "enabled": true,
+      "description": "Kubernetes API Server 连接诱捕"
+    },
+    {
+      "id": "http",
+      "name": "HTTP",
+      "port": 8080,
+      "enabled": true,
+      "description": "HTTP 备用端口（8080）诱捕"
+    },
+    {
+      "id": "elasticsearch",
+      "name": "Elasticsearch",
+      "port": 9200,
+      "enabled": true,
+      "description": "Elasticsearch HTTP 接口连接诱捕"
+    },
+    {
+      "id": "memcached",
+      "name": "Memcached",
+      "port": 11211,
+      "enabled": true,
+      "description": "Memcached 缓存服务连接诱捕"
+    },
+    {
+      "id": "rabbitmq",
+      "name": "RabbitMQ 管理",
+      "port": 15672,
+      "enabled": true,
+      "description": "RabbitMQ 管理界面连接诱捕"
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB",
+      "port": 27017,
+      "enabled": true,
+      "description": "MongoDB 数据库连接诱捕"
     }
   ]
 }
