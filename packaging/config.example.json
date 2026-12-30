@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "listen_address": "",
+  "auto_block": true,
+  "simulate_firewall": true,
+  "block_duration": "24h",
+  "log_retention_days": 30,
+  "max_blocked_addresses": 10000,
+  "protected_addresses": [
+    "127.0.0.0/8",
+    "::1/128"
+  ],
+  "ports": [
+    {
+      "id": "ftp",
+      "name": "FTP",
+      "port": 21,
+      "enabled": true,
+      "description": "FTP 连接诱捕"
+    },
+    {
+      "id": "mysql",
+      "name": "MySQL",
+      "port": 3306,
+      "enabled": true,
+      "description": "MySQL 连接诱捕"
+    },
+    {
+      "id": "rdp",
+      "name": "RDP",
+      "port": 3389,
+      "enabled": true,
+      "description": "RDP 连接诱捕（不模拟远程桌面协议）"
+    },
+    {
+      "id": "http-8080",
+      "name": "HTTP",
+      "port": 8080,
+      "enabled": true,
+      "description": "HTTP 备用端口连接诱捕"
+    },
+    {
+      "id": "ssh",
+      "name": "SSH",
+      "port": 22,
+      "enabled": false,
+      "description": "SSH 连接诱捕，启用前请确认真实管理服务不会冲突"
+    },
+    {
+      "id": "telnet",
+      "name": "Telnet",
+      "port": 23,
+      "enabled": false,
+      "description": "Telnet 连接诱捕"
+    },
+    {
+      "id": "redis",
+      "name": "Redis",
+      "port": 6379,
+      "enabled": false,
+      "description": "Redis 连接诱捕"
+    }
+  ]
+}
